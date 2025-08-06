@@ -25,17 +25,3 @@ sepia-filter-detection/
 └── README.md                 # Documentation  
 
 ---
-
-## 🚀 Run
-```bash
-# Clone repository
-git clone https://github.com/username/sepia-filter-detection.git
-cd sepia-filter-detection
-
-# Install dependencies
-pip install -r requirements.txt
-
-# Run desired model
-python ann_sklearn.py
-python ann_custom.py
-python cnn_pytorch.py
